@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="id">
+<head>
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f3efe6;
+  color: #1a1a1a;
+}
+</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Pesona - Tradisi & Budaya Ambon</title>
+  <style>
+    :root{--green:#0f5132;--mint:#eaf3ec;--accent:#c65a2a;--card:#f7f5f1}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, Arial, sans-serif;margin:0;color:#123;line-height:1.5;background:linear-gradient(180deg,var(--mint),#fff)}
+    header{background:linear-gradient(90deg,var(--green),#0b3b28);color:white;padding:26px 24px;position:sticky;top:0;z-index:100}
+    .container{max-width:1100px;margin:0 auto;padding:0 20px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:56px;height:56px;border-radius:8px;background:rgba(255,255,255,0.06);display:flex;align-items:center;justify-content:center;font-weight:700}
+    nav{margin-left:auto}
+    nav a{color:rgba(255,255,255,0.92);text-decoration:none;margin:0 10px;font-weight:600}
+    nav a:hover{opacity:.85}
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:center;padding:40px 0}
+    .hero h1{font-size:32px;margin:0 0 10px}
+    .hero p{margin:0 0 16px;color:rgba(255,255,255,0.95)}
+    .btn{background:var(--accent);color:white;padding:10px 14px;border-radius:8px;text-decoration:none;display:inline-block}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+    section{padding:48px 0}
+    h2.section-title{display:flex;align-items:center;gap:12px;margin:0 0 18px}
+    .lead{max-width:760px;color:#2b3b34}
+    .grid{display:grid;gap:18px}
+    .grid.cards{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+    .media{width:100%;height:200px;object-fit:cover;border-radius:10px}
+    footer{background:var(--green);color:white;padding:28px 0;margin-top:18px}
+    /* gallery */
+    .gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+    .pill{display:inline-block;background:#fff;border-radius:999px;padding:6px 12px;font-weight:600;color:var(--green)}
+    /* responsive */
+    @media(max-width:880px){
+      .hero{grid-template-columns:1fr; text-align:left}
+      nav{display:none}
+    }
+    /* simple lightbox */
+    .lightbox{position:fixed;inset:0;background:rgba(0,0,0,0.8);display:none;align-items:center;justify-content:center;padding:20px}
+    .lightbox img{max-width:95%;max-height:90%;border-radius:8px}
+    .closeLB{position:absolute;right:18px;top:18px;color:white;font-size:22px}
+    /* small info list */
+    .info-list{display:flex;gap:16px;flex-wrap:wrap}
+    .info-item{background:#fff;padding:12px 14px;border-radius:10px;flex:1;min-width:200px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container" style="display:flex;align-items:center;">
+      <div class="brand">
+        <div class="logo">PB</div>
+        <div>
+          <div style="font-weight:800;font-size:18px">Pesona</div>
+          <div style="font-size:12px;opacity:.9">Tradisi & Budaya Ambon</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#beranda">Beranda</a>
+        <a href="#sejarah">Sejarah</a>
+        <a href="#tarian">Tarian</a>
+        <a href="#musik">Musik</a>
+        <a href="#kuliner">Kuliner</a>
+        <a href="#galeri">Galeri</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO / BERANDA -->
+    <section id="beranda" class="hero">
+      <div>
+        <h1>Pesona — Tradisi & Budaya Ambon</h1>
+        <p class="lead">Ambon — ibu kota Provinsi Maluku — terkenal dengan keberagaman budaya, lautan yang memikat, dan tradisi-tradisi yang hidup dari generasi ke generasi. Situs ini memperkenalkan sejarah, tarian, musik, kuliner, dan tempat wisata unggulan Ambon.</p>
+        <p><a class="btn" href="#sejarah">Pelajari Sejarah</a> <a style="margin-left:12px;" href="#galeri" class="pill">Lihat Galeri</a></p>
+      </div>
+      <div class="card">
+        <img src="halaman header.jpg" alt="Pemandangan Ambon" class="media">
+        <h3 style="margin-top:12px;margin-bottom:6px">Sekilas tentang Ambon</h3>
+        <p style="margin:0;color:#264032">Kota Ambon terletak di Pulau Ambon dan Pulau-pulau sekitarnya. Kota ini memiliki sejarah panjang sebagai pusat perdagangan rempah, tempat pertemuan budaya lokal dan pengaruh asing, serta pusat kegiatan agama dan seni tradisional di Maluku.</p>
+      </div>
+    </section>
+
+    <!-- SEJARAH -->
+    <section id="sejarah">
+      <h2 class="section-title">Sejarah Ambon</h2>
+      <div class="card">
+        <p class="lead">Ambon dikenal sejak lama sebagai salah satu pelabuhan penting di kepulauan Nusantara karena letak strategisnya di jalur rempah. Selama abad ke-16 sampai ke-19, Ambon menjadi pusat persaingan antara pedagang lokal dan pelaut Eropa — khususnya Portugis dan Belanda — yang mencari cengkeh dan pala. Perpaduan pengaruh ini membentuk budaya lokal yang kaya: bahasa Ambon, musik, tari, dan adat istiadat yang tetap dilestarikan hingga kini.</p>
+        <div style="margin-top:18px" class="info-list">
+          <div class="info-item"><strong>Era Rempah</strong><p style="margin:8px 0 0">Ambon sebagai bagian dari rute rempah memicu interaksi luas dengan bangsa Eropa.</p></div>
+          <div class="info-item"><strong>Pengaruh Kolonial</strong><p style="margin:8px 0 0">Administrasi Belanda meninggalkan institusi dan bangunan yang masih dapat ditemukan di beberapa tempat.</p></div>
+          <div class="info-item"><strong>Warisan Budaya</strong><p style="margin:8px 0 0">Bahasa, musik, tarian, dan kuliner unik yang terus diwariskan.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TARIAN -->
+    <section id="tarian">
+      <h2 class="section-title">Tarian: Cakalele</h2>
+      <div class="grid" style="grid-template-columns:1fr 320px;align-items:start">
+        <div class="card">
+          <img src="penari.jpg" alt="Tarian Cakalele" class="media">
+          <h3 style="margin-top:12px">Tarian Cakalele</h3>
+          <p>Cakalele adalah tarian perang tradisional masyarakat Maluku yang biasanya dibawakan oleh penari pria. Tari ini menggambarkan keberanian, semangat juang, dan solidaritas kelompok. Penari menggunakan tongkat atau pedang kayu, perisai, serta aksesoris tradisional. Gerakan tarian bersifat energik, penuh hentakan kaki, dan sering diiringi teriakan serta irama intens.</p>
+          <p><strong>Makna:</strong> Sebagai simbol keberanian dan penghormatan kepada leluhur, juga sering dipertunjukkan pada upacara adat, penyambutan tamu penting, dan festival budaya.</p>
+        </div>
+        <aside class="card">
+          <h4>Elemen Utama Cakalele</h4>
+          <ul>
+            <li>Busana tradisional: sarung, ikat kepala, dan aksesoris kayu.</li>
+            <li>Properti: tombak/pedang kayu dan perisai.</li>
+            <li>Musik pengiring: ritme drum dan pengeras suara vokal.</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- MUSIK -->
+    <section id="musik">
+      <h2 class="section-title">Musik: Alat Musik Tifa</h2>
+      <div class="card">
+        <div style="display:grid;grid-template-columns:260px 1fr;gap:18px;align-items:center">
+          <img src="tifa.jpg" alt="Alat Musik Tifa" class="media" style="height:220px">
+          <div>
+            <h3>Tifa</h3>
+            <p>Tifa adalah alat musik tradisional yang banyak ditemukan di Maluku dan Papua. Bentuknya seperti drum tabung yang dibuat dari kayu berongga, permukaan atasnya dilapisi kulit yang dipukul untuk menghasilkan ritme. Tifa memainkan peran penting dalam upacara adat, tari cakalele, dan kegiatan sosial kemasyarakatan.</p>
+            <p><strong>Ciri khas:</strong> Berbagai ukuran tifa memberi variasi nada; dimainkan sendiri atau berkelompok sebagai pengiring tari dan lagu-lagu tradisional.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KULINER -->
+    <section id="kuliner">
+      <h2 class="section-title">Kuliner Khas Ambon</h2>
+      <div class="grid cards">
+        <div class="card">
+          <img src="papeda.webp" alt="Papeda" class="media">
+          <h3>Papeda</h3>
+          <p>Papeda adalah bubur sagu khas kawasan timur Indonesia. Teksturnya lengket dan kenyal — biasanya disantap hangat bersama kuah ikan kuning yang asam segar. Di Ambon, papeda menjadi hidangan pokok pada berbagai acara keluarga dan perayaan.</p>
+        </div>
+        <div class="card">
+          <img src="ikan kuah kuning .jpg" alt="Ikan Kuah Kuning" class="media">
+          <h3>Ikan Kuah Kuning</h3>
+          <p>Ikan Kuah Kuning merupakan sejenis sup ikan berbumbu kunyit sehingga berwarna kuning cerah. Dilengkapi dengan rempah-rempah lokal, jeruk nipis, dan sayuran, olahan ini memberikan rasa segar dan hangat—sering menjadi pasangan papeda.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERI -->
+    <section id="galeri">
+      <h2 class="section-title">Galeri & Tempat Wisata</h2>
+      <p class="lead">Berikut beberapa foto yang menampilkan keindahan Ambon, termasuk pantai yang disebut Pantai Hidden Paradise — sebuah nama populer untuk pantai terpencil yang menawarkan pasir putih, air jernih, dan suasana tenang.</p>
+      <div class="gallery-grid" style="margin-top:18px">
+        <img class="card" src="liang-beach.jpg" alt="Pantai Ambon" onclick="openLightbox(this.src,this.alt)">
+        <img class="card" src="suasana.jpg" alt="Pulau sekitar Ambon" onclick="openLightbox(this.src,this.alt)">
+        <img class="card" src="pemandangan 1.jpg" alt="Sunset Ambon" onclick="openLightbox(this.src,this.alt)">
+        <img class="card" src="pemandangan 2.jpg" alt="Pantai Hidden Paradise" onclick="openLightbox(this.src,this.alt)">
+      </div>
+      <div style="margin-top:18px" class="card">
+        <h3>Pantai Hidden Paradise</h3>
+        <p>Pantai Hidden Paradise (nama populer untuk pantai terpencil di sekitar Ambon) adalah tempat yang sempurna bagi pengunjung yang mencari ketenangan dan pemandangan laut yang jernih. Akses ke pantai ini sering membutuhkan perjalanan perahu singkat atau melewati jalan setapak, namun pesonanya sangat sepadan: pasir putih, air tenang, dan spot snorkeling yang kaya kehidupan laut.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap">
+      <div>
+        <strong>Pesona</strong>
+        <div style="opacity:.9;margin-top:6px">Tradisi & Budaya Ambon • Pelajari, lestarikan, dan bagikan.</div>
+      </div>
+      <div style="opacity:.9">&copy; 2025 Pesona. Semua hak cipta dilindungi.</div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" onclick="closeLightbox(event)">
+    <div class="closeLB">✕</div>
+    <img id="lbImg" src="" alt="">
+  </div>
+
+  <script>
+    // Nav smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',e=>{
+        e.preventDefault();
+        const id = a.getAttribute('href').slice(1);
+        const el = document.getElementById(id);
+        if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+      });
+    });
+
+    // Lightbox
+    function openLightbox(src,alt){
+      const lb = document.getElementById('lightbox');
+      const img = document.getElementById('lbImg');
+      img.src = src; img.alt = alt || '';
+      lb.style.display = 'flex';
+    }
+    function closeLightbox(e){
+      if(e.target.id === 'lightbox' || e.target.classList.contains('closeLB')){
+        document.getElementById('lightbox').style.display = 'none';
+        document.getElementById('lbImg').src='';
+      }
+    }
+    // responsive: show simple mobile nav toggle
+    // if you want a mobile menu, we can add later
+  </script>
+</body>
+</html>
